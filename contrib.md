@@ -6,7 +6,7 @@ permalink: /contrib/
 
 Raccolta dei miei contributi pubblici su GitHub — PR, issue e discussioni a cui ho partecipato come autore. Repo principale: [github.com/buoncri](https://github.com/buoncri). Per il codice più recente vedi anche [tutti i repository](https://github.com/buoncri?tab=repositories).
 
-> **Nota:** elenco raggruppato per repository, generato il **2026-12-29** via GitHub Search API (`search/issues?q=author:buoncri is:public`, 66 risultati totali — solo repository pubblici). I conteggi includono PR e issue. Sotto trovi dettaglio per i repo con più attività; i singoli contributi minori sono in coda in "Altri".
+> **Nota:** elenco raggruppato per repository, generato il **2026-12-30** via GitHub Search API (`search/issues?q=author:buoncri is:public`, 65 risultati totali — solo repository pubblici). I conteggi includono PR e issue. Sotto trovi dettaglio per i repo con più attività; i singoli contributi minori sono in coda in "Altri".
 
 ## Panoramica
 
@@ -21,7 +21,7 @@ Raccolta dei miei contributi pubblici su GitHub — PR, issue e discussioni a cu
 | [3liz/lizmap-web-client](https://github.com/3liz/lizmap-web-client) | 2 | issue |
 | [nextcloud/maps](https://github.com/nextcloud/maps) | 2 | issue |
 | [anvoz/CodeIgniter-Skeleton](https://github.com/anvoz/CodeIgniter-Skeleton) | 2 | issue |
-| Altri (singoli) | 16 | 1 contributo ciascuno (vedi sotto) |
+| Altri (singoli) | 15 | 1 contributo ciascuno (vedi sotto) |
 
 ---
 
@@ -118,7 +118,6 @@ Contributi singoli su repo diversi (link diretto):
 - [buoncri/kimai2](https://github.com/buoncri/kimai2) (1)
 - [nnseva/django-leaflet-admin-list](https://github.com/nnseva/django-leaflet-admin-list) (1)
 - [traccar/traccar](https://github.com/traccar/traccar) (1)
-- [fastapi-admin/restful-admin](https://github.com/fastapi-admin/restful-admin) (1)
 - [kevinpapst/AdminLTEBundle](https://github.com/kevinpapst/AdminLTEBundle) (1)
 - [buoncri/traccar-api-php](https://github.com/buoncri/traccar-api-php) (1)
 - [buoncri/snipe-it](https://github.com/buoncri/snipe-it) (1)
